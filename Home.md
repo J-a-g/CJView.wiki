@@ -1,4 +1,4 @@
-Welcome to the CJView wiki!
+
 allprojects {
 		repositories {
 			...
